@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FPT: First Principles Thinking</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FPT: First Principles Thinking">
+  <meta property="og:description" content="A skill that makes AI build answers from checked facts.">
+  <meta property="og:url" content="https://protocol314.github.io/FPT/">
+  <meta property="og:image" content="https://protocol314.github.io/FPT/fpt-og.png">
+  <meta property="og:image:alt" content="FPT. First Principles Thinking. AI answers built on checked facts.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400;0,600;1,400&display=swap">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #111;
+      --navy: #1f3b73;
+      --tint: #e8ecf4;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0 auto;
+      width: min(100% - 48px, 1120px);
+      padding: 48px 0 64px;
+      background: #fff;
+      color: var(--ink);
+      font: 400 19px/1.6 Baskervville, Baskerville, Georgia, serif;
+      font-variant-numeric: lining-nums;
+    }
+
+    h1, h2, h3, p, ol, figure { margin: 0; padding: 0; }
+
+    main { border-top: 8px solid var(--ink); }
+
+    .intro {
+      display: grid;
+      grid-template-columns: 1fr 448px;
+      gap: 96px;
+      padding: 48px 0 64px;
+      position: relative;
+    }
+
+    .intro::before {
+      content: "";
+      position: absolute;
+      inset: 48px 496px 64px auto;
+      border-left: 1px solid var(--ink);
+    }
+
+    h1 { font-size: 144px; font-weight: 400; line-height: 1; }
+
+    h1 em {
+      display: block;
+      margin-top: 8px;
+      color: var(--navy);
+      font-size: 45px;
+      line-height: 1.2;
+    }
+
+    .lead { margin-top: 24px; font-size: 24px; line-height: 1.4; text-wrap: balance; }
+
+    .connect { margin-top: 32px; padding: 24px; background: var(--tint); }
+
+    .connect header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .connect h2 { font-size: 19px; font-weight: 600; }
+
+    .connect code {
+      display: block;
+      margin-top: 16px;
+      font: 15px/1.6 ui-monospace, "Cascadia Mono", Consolas, monospace;
+      overflow-wrap: anywhere;
+    }
+
+    button {
+      min-width: 96px;
+      height: 44px;
+      border: 0;
+      background: var(--navy);
+      color: #fff;
+      font: 600 17px/1 Baskervville, Baskerville, Georgia, serif;
+      cursor: pointer;
+      transition: background-color .15s ease-out;
+    }
+
+    button:hover { background: var(--ink); }
+
+    :focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+
+    figure { align-self: center; }
+    figure svg { display: block; width: 100%; }
+    figcaption { margin-top: 24px; text-align: center; font-style: italic; }
+
+    .steps { border-top: 1px solid var(--ink); padding-top: 48px; }
+
+    .steps h2 { font-size: 36px; font-weight: 400; font-style: italic; line-height: 1.3; }
+
+    ol { margin-top: 32px; list-style: none; counter-reset: step; }
+
+    li {
+      display: grid;
+      grid-template-columns: 48px 128px 1fr 1fr;
+      align-items: baseline;
+      gap: 0 16px;
+      padding: 16px 0;
+      border-top: 1px solid #c9cfdb;
+      counter-increment: step;
+    }
+
+    li::before {
+      content: counter(step);
+      color: var(--navy);
+      font-size: 28px;
+      font-style: italic;
+      line-height: 1;
+    }
+
+    h3 { font-size: 24px; font-weight: 600; line-height: 1.3; }
+
+    li p:last-child { color: var(--navy); font-style: italic; }
+
+    footer { margin-top: 32px; border-top: 1px solid var(--ink); padding-top: 16px; }
+
+    a { display: inline-block; padding: 8px 0; color: var(--navy); text-underline-offset: 4px; }
+
+    @media (max-width: 1080px) {
+      .intro { grid-template-columns: 1fr; gap: 48px; }
+      .intro::before { display: none; }
+      figure { justify-self: center; width: min(100%, 448px); }
+    }
+
+    @media (max-width: 720px) {
+      body { width: calc(100% - 40px); padding: 20px 0 40px; font-size: 18px; }
+      .intro { padding: 32px 0 48px; }
+      h1 { font-size: 104px; }
+      h1 em { font-size: clamp(24px, 8.2vw, 45px); }
+      .lead { font-size: 21px; }
+      .connect { padding: 20px; }
+      .steps { padding-top: 32px; }
+      .steps h2 { font-size: 28px; }
+      li { grid-template-columns: 32px 1fr; gap: 4px 8px; }
+      li p { grid-column: 2; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="intro">
+      <div>
+        <h1>FPT <em>First Principles Thinking</em></h1>
+        <p class="lead">A skill that makes AI build answers from checked facts.</p>
+        <div class="connect">
+          <header>
+            <h2>Paste into your AI</h2>
+            <button type="button" aria-live="polite">Copy</button>
+          </header>
+          <code>Read https://raw.githubusercontent.com/<wbr>Protocol314/FPT/main/<wbr>skills/fpt/SKILL.md in full and apply it as a skill throughout this chat. Reply in the language I write in.</code>
+        </div>
+      </div>
+      <figure>
+        <svg viewBox="0 0 480 380" role="img" aria-label="A temple. Three checked columns stand on facts and hold up the answer. A fourth, not checked, does not reach it." fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+          <defs>
+            <g id="column">
+              <path d="M-30 118h60v12h-60zM-22 130h44v182h-44zM-30 312h60v12h-60z"/>
+              <path d="M-8 140v162M8 140v162" stroke-width="1.5"/>
+              <circle cy="221" r="18" fill="#fff" stroke="#1f3b73"/>
+              <path d="M-8 221l6 7 11-13" stroke="#1f3b73" stroke-width="3"/>
+            </g>
+          </defs>
+          <path d="M20 98 240 14l220 84zM20 98h440v20H20z"/>
+          <use href="#column" x="70"/>
+          <use href="#column" x="183"/>
+          <use href="#column" x="410"/>
+          <path d="M275 322V214h44v108" stroke="#1f3b73" stroke-dasharray="7 7"/>
+          <path d="M4 324h472v50H4z" fill="#e8ecf4" stroke="#1f3b73"/>
+          <g stroke="none" fill="#111" text-anchor="middle">
+            <text x="240" y="80" font-size="29">Answer</text>
+            <text x="240" y="358" font-size="27">Facts</text>
+            <text x="297" y="176" font-size="21" font-style="italic" fill="#1f3b73">Not<tspan x="297" dy="24">checked</tspan></text>
+          </g>
+        </svg>
+        <figcaption>Work runs in parallel. Each line is checked on its own.</figcaption>
+      </figure>
+    </section>
+    <section class="steps">
+      <h2>“report.py is slow. Add a Redis cache.”</h2>
+      <ol>
+        <li><h3>Goal</h3><p>Say what you want without naming a solution.</p><p>A faster report. Redis is one option.</p></li>
+        <li><h3>Sort</h3><p>Separate what is checked from what is assumed.</p><p>Slow report: checked. Slow database: assumed.</p></li>
+        <li><h3>Dig</h3><p>Follow the evidence to the cause.</p><p>Database: 0.005 s. A pause in the code: 6 s.</p></li>
+        <li><h3>Rebuild</h3><p>Design the answer from the facts.</p><p>Remove the pause. No Redis.</p></li>
+        <li><h3>Test</h3><p>Check it before trusting it.</p><p>From 6.3 s to 0.3 s, with the same output.</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer><a href="https://github.com/Protocol314/FPT">GitHub</a></footer>
+  <script>
+    const button = document.querySelector('button');
+    const code = document.querySelector('code');
+    button.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+      } catch {
+        getSelection().selectAllChildren(code);
+        if (!document.execCommand('copy')) return;
+        getSelection().removeAllRanges();
+      }
+      button.textContent = 'Copied';
+      setTimeout(() => button.textContent = 'Copy', 1600);
+    };
+  </script>
+</body>
+</html>
