@@ -4,6 +4,8 @@
 [![MIT 라이선스](https://img.shields.io/github/license/Protocol314/FPT?style=flat-square&color=5b74a8)](LICENSE)
 [![GitHub 스타](https://img.shields.io/github/stars/Protocol314/FPT?style=flat-square&logo=github&color=111111)](https://github.com/Protocol314/FPT/stargazers)
 
+[![FPT. 제1원리 사고. 확인된 사실 위에 쌓은 AI의 답.](fpt-og.png)](https://protocol314.github.io/FPT/)
+
 [English](README.md)
 
 FPT는 AI가 흔한 조언을 되풀이하지 않고, 확인된 사실에서부터 답을 쌓아 올리게 하는 스킬입니다. 개인적인 고민, 막힌 문제, 프로젝트, 과제, 되돌리기 어려운 결정에 쓸 수 있습니다.

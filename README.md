@@ -4,6 +4,8 @@
 [![MIT License](https://img.shields.io/github/license/Protocol314/FPT?style=flat-square&color=5b74a8)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/Protocol314/FPT?style=flat-square&logo=github&color=111111)](https://github.com/Protocol314/FPT/stargazers)
 
+[![FPT. First Principles Thinking. AI answers built on checked facts.](fpt-og.png)](https://protocol314.github.io/FPT/)
+
 [한국어](README.KO.md)
 
 FPT is a skill that makes an AI assistant reason from checked facts instead of repeating the usual advice. Use it for personal dilemmas, stuck problems, projects, assignments and decisions that are hard to undo.
